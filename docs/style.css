@@ -11,6 +11,11 @@ hr {
     background-color: white; /* opaque bar */
 }
 
+p {
+  word-wrap: break-word;
+  /* text-indent: 3rem; */
+}
+
 button {
     font-family: 'Outfit', sans-serif;
     background-color: rgba(0, 0, 0, 0);
@@ -26,10 +31,6 @@ a:link {
     background-color: transparent;
     text-decoration: underline;
   }
-
-/* p {
-    text-indent: 3rem;
-} */
 
 h1, h2, h3 {
   margin: 0px;
@@ -79,4 +80,40 @@ img {
 /* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
   background: #2d66e2; 
+}
+
+/* sidebar, for devlogs */
+
+.sidebar {
+  list-style-type: none;
+  margin: -1.5rem;
+  padding: 1rem;
+  width: 300px;
+  background-color: #121238;
+  height: 100%;
+  position: fixed;
+  overflow: auto; 
+}
+
+.sidebar li {
+  color: white;
+  text-decoration: none;
+  text-wrap-style: auto;
+  font-size: x-large;
+}
+
+/* .sidebar li.active {
+  font-weight: bold;
+}
+
+.sidebar li:not(.active) {
+  font-style: italic;
+} for testing, delete when done */
+
+.sidebar li:hover {
+  text-decoration: underline;
+}
+
+.currDevlog {
+  margin: 300px;
 }
